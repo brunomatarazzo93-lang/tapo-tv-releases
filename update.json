@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.0.7",
-  "apkUrl": "https://raw.githubusercontent.com/brunomatarazzo93-lang/tapo-tv-releases/main/apk/TapoTV-2.0.7.apk",
-  "sha256": "8179e4fa1e481e98678aa51223f3fd393d63caabd4520e896d04d5808e471806",
-  "notes": "Primera versión con actualización dentro de la app. Conexión más robusta con cámaras C310."
+  "versionCode": 8,
+  "versionName": "2.0.8",
+  "apkUrl": "https://raw.githubusercontent.com/brunomatarazzo93-lang/tapo-tv-releases/main/apk/TapoTV-2.0.8.apk",
+  "sha256": "92421a7205f1ed06a1b19a68815b85e5e045c02e992616e4a2cda5d11b72d740",
+  "notes": "Nuevo motor de video VLC de respaldo: las cámaras que quedaban cargando (como la Tapo C310) cambian solas a VLC. Diagnóstico técnico de la cámara en pantalla. Corrige el nombre «Tapo Tapo»."
 }
