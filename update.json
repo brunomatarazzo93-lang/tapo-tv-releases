@@ -1,0 +1,7 @@
+{
+  "versionCode": 7,
+  "versionName": "2.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/brunomatarazzo93-lang/tapo-tv-releases/main/apk/TapoTV-2.0.7.apk",
+  "sha256": "8179e4fa1e481e98678aa51223f3fd393d63caabd4520e896d04d5808e471806",
+  "notes": "Primera versión con actualización dentro de la app. Conexión más robusta con cámaras C310."
+}
